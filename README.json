@@ -838,7 +838,7 @@
             "language": "Julia",
             "license": "MIT",
             "last_commit": "2026-11-28T05:58:42Z",
-            "open_issues": 62,
+            "open_issues": 63,
             "owner": "ClapeyronThermo",
             "repo": "Clapeyron.jl",
             "stars": 304,
@@ -1122,7 +1122,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:12:30.623Z",
+    "last_updated": "2026-11-29T17:12:02.161Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of online chemical engineering education resources",
