@@ -24,7 +24,7 @@ Please be respectful of the people who have created these resources. If you want
   * [CHBE 241 Material and Energy Balances](https://chbe241.github.io/) - University of British Columbia, Prof. Jonathan Verrett. And related [resources](https://github.com/OpenChemE/CHBE241) ⭐ 12 | 🐛 7 | 🌐 HTML | 📅 2021-07-14.
   * [ChEn-1070 Introduction to Chemical Engineering](https://github.com/dpploy/chen-1070) ⭐ 4 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2026-05-11 - UMass Lowell; Fall 2019; Profs. Manohar and de Almeida.
   * [CHBE220 Founding Principles in Chemical and Biological Engineering I](https://github.com/OpenChemE/CHBE220-OER-Dev) ⭐ 4 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2020-08-10 - University of British Columbia.
-  * [CBE20255 - Introduction to Chemical Engineering](https://github.com/wmfschneider/CBE20255) ⭐ 1 | 🐛 0 | 🌐 TeX | 📅 2020-12-07 - University of Notre Dame, Prof. William Schneider. Additional [version](https://github.com/jckantor/CBE20255) ⭐ 199 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-06-28 available from Prof. Jeffrey Kantor.
+  * [CBE20255 - Introduction to Chemical Engineering](https://github.com/wmfschneider/CBE20255) ⭐ 1 | 🐛 0 | 🌐 TeX | 📅 2020-12-07 - University of Notre Dame, Prof. William Schneider. Additional [version](https://github.com/jckantor/CBE20255) ⭐ 200 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2019-06-28 available from Prof. Jeffrey Kantor.
 * **Computational / Numerical / Math Methods / AI / ML**
   * [Python for Chemical Engineers](https://github.com/CAChemE/Python-Chemical-Engineers) ⭐ 96 | 🐛 0 | 🌐 Python | 📅 2016-09-27 - CAChemE
   * [Numerical Methods and Statistics](https://github.com/whitead/numerical_stats) ⭐ 67 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2020-09-01 - University of Rochester, Prof. Andrew White.
@@ -70,7 +70,7 @@ Please be respectful of the people who have created these resources. If you want
   * [Safety and Chemical Engineering Education (SAChE) from AIChE](https://www.aiche.org/ccps/education/safety-and-chemical-engineering-education-sache-certificate-program)
   * [SAFEChE - Process Safety Across the Chemical Engineering Curriculum](https://safeche.engin.umich.edu/) - University of Michigan, originally developed by Prof. H. Scott Fogler, now led by Dr. Christopher Barr.
 * **Other**
-  * [CBE40455 Process Operations](https://github.com/jckantor/CBE40455) ⭐ 45 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-05-14 - University of Notre Dame, Prof. Jeffrey Kantor. Previous version from [2020](https://github.com/jckantor/CBE40455-2020) ⭐ 10 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2020-11-06. Other [version](https://github.com/jckantor/cbe60455) ⭐ 2 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2022-12-08 also available.
+  * [CBE40455 Process Operations](https://github.com/jckantor/CBE40455) ⭐ 46 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-05-14 - University of Notre Dame, Prof. Jeffrey Kantor. Previous version from [2020](https://github.com/jckantor/CBE40455-2020) ⭐ 10 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2020-11-06. Other [version](https://github.com/jckantor/cbe60455) ⭐ 2 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2022-12-08 also available.
   * [CBE60547 Computational Chemistry](https://github.com/wmfschneider/CBE60547) ⭐ 21 | 🐛 0 | 🌐 Mathematica | 📅 2019-12-09 - University of Notre Dame, Prof. William Schneider. Previous versions available from [2015](https://github.com/wfschneidergroup/computational-chemistry) ⭐ 1 | 🐛 0 | 🌐 TeX | 📅 2015-03-24, [2017](https://github.com/wfschneidergroup/CC_Fall_2017) ⭐ 1 | 🐛 0 | 🌐 Mathematica | 📅 2017-12-05, and [2019](https://github.com/wfschneidergroup/CBE60547) ⭐ 0 | 🐛 0 | 📅 2019-09-05.
   * [Data Driven Process Systems Engineering](https://github.com/DDPSE/GT_DataDrivenPSE_Course) ⭐ 14 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2023-04-27 - Georgia Tech, Prof. Fani Boukouvala.
   * [CBE30324 Physical Chemistry for Chemical Engineers](https://github.com/wmfschneider/CHE30324) ⭐ 3 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-05-03 - University of Notre Dame, Prof. William Schneider. [Additional version](https://github.com/wfschneidergroup/CHE30324) ⭐ 0 | 🐛 0 | 📅 2020-01-13 also available.
@@ -104,7 +104,7 @@ Please be respectful of the people who have created these resources. If you want
 
 ## Software and Packages
 
-* [Clapeyron.jl](https://github.com/ClapeyronThermo/Clapeyron.jl) ⭐ 304 | 🐛 63 | 🌐 Julia | 📅 2026-11-28 - Julia package for thermodynamic property calculations / equations of state.
+* [Clapeyron.jl](https://github.com/ClapeyronThermo/Clapeyron.jl) ⭐ 304 | 🐛 63 | 🌐 Julia | 📅 2026-11-30 - Julia package for thermodynamic property calculations / equations of state.
 * [Chemics](https://github.com/wigging/chemics) ⭐ 210 | 🐛 2 | 🌐 Python | 📅 2024-03-10 - Python package for chemistry and chemical engineering applications.
 * [pychemqt](https://github.com/jjgomera/pychemqt) ⭐ 182 | 🐛 7 | 🌐 Python | 📅 2026-09-11 - free software tool for calculation and design of unit operations in chemical engineering.
 * [OpSim](https://github.com/opsim/opsim) ⭐ 43 | 🐛 22 | 🌐 Pascal | 📅 2019-08-13 - open source Chemical Engineering Process Simulator with a user friendly drag-and-drop graphical user interface and an underlying high performance simulation engine.
@@ -138,7 +138,7 @@ People and organizations on GitHub who have multiple repositories related to che
 ## General Jupyter Education
 
 * [Teaching and Learning with Jupyter](https://jupyter4edu.github.io/jupyter-edu-book/)
-* [nbgrader](https://github.com/jupyter/nbgrader) ⭐ 1,371 | 🐛 295 | 🌐 Python | 📅 2026-11-03 - A system for assigning and grading Jupyter notebooks.
+* [nbgrader](https://github.com/jupyter/nbgrader) ⭐ 1,371 | 🐛 294 | 🌐 Python | 📅 2026-11-30 - A system for assigning and grading Jupyter notebooks.
 
 ## Miscellaneous
 
@@ -159,4 +159,4 @@ People and organizations on GitHub who have multiple repositories related to che
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
