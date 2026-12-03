@@ -837,8 +837,8 @@
             "id": 267659508,
             "language": "Julia",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:45:09Z",
-            "open_issues": 62,
+            "last_commit": "2026-12-03T06:41:56Z",
+            "open_issues": 61,
             "owner": "ClapeyronThermo",
             "repo": "Clapeyron.jl",
             "stars": 304,
@@ -1102,11 +1102,11 @@
             "id": 73977763,
             "language": null,
             "license": null,
-            "last_commit": "2024-03-15T00:55:18Z",
-            "open_issues": 36,
+            "last_commit": "2026-12-02T16:19:45Z",
+            "open_issues": 35,
             "owner": "hsiaoyi0504",
             "repo": "awesome-cheminformatics",
-            "stars": 900,
+            "stars": 899,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1122,7 +1122,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:10:33.943Z",
+    "last_updated": "2026-12-03T10:42:44.266Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of online chemical engineering education resources",
